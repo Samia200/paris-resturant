@@ -1,14 +1,14 @@
 export const contact = {
   name: "Le Confidentiel",
-  address: "6 rue Robert Estienne, 75008 Paris",
-  phone: "01 53 76 37 38",
-  phoneHref: "tel:+33153763738",
-  whatsapp: "+33 6 58 08 08 18",
+  address: "the edress ",
+  phone: "9999999999",
+  phoneHref: "tel:+9999999",
+  whatsapp: "+9999999999",
   whatsappHref:
-    "https://wa.me/33658080818?text=Bonjour%20Le%20Confidentiel%2C%20je%20souhaite%20r%C3%A9server%20une%20table.",
+    "https://wa.me/",
   instagram: "https://www.instagram.com/le.confidentiel/",
   maps:
-    "https://www.google.com/maps/search/?api=1&query=Le+Confidentiel+6+rue+Robert+Estienne+75008+Paris",
+    "https://www.google.com/maps",
 };
 
 export const openingHours = [
